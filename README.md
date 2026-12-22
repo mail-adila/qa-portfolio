@@ -18,5 +18,16 @@ Python · Java · Selenium · Appium · Postman · SQL · Git · JIRA · Jenkins
 - Regulated medical-device testing, where traceability and rigour matter
 - ISTQB-CTFL
 
+## Where I've done this
+- **Abbott Neuromodulation (via Capgemini), Plano** — test engineering for regulated medical devices, where traceability and rigour matter
+- **Dell Technologies, Bengaluru** — Senior SDET / test automation lead: Python API automation, framework design, mentoring and metrics
+- **QBurst, Kochi** — software automation engineering across product teams
+
+## Roadmap
+1. API automation — Python, pytest, requests
+2. UI automation — Playwright and TypeScript
+3. CI/CD — GitHub Actions and Docker
+4. Framework design — fixtures, test data, reporting and failure analysis
+
 ## What to look for
 Each project has a short README: what it tests, how to run it, and what design choices I made and why.
