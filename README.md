@@ -1,2 +1,22 @@
-# qa-portfolio
-QA/SDET portfolio — API, UI and framework practice
+# Adila Karim — QA/SDET Portfolio
+
+I build test automation that catches real bugs early and gives teams fast, reliable feedback on every change.
+
+Senior SDET with experience in Python API automation, Selenium, TestNG, Jenkins, and framework design across healthcare, enterprise, and product teams.
+
+## Start here
+- **API automation:** Python, pytest, and requests — auth, negative cases, data-driven tests, and reporting
+- **UI automation:** Playwright and TypeScript — stable locators, page objects, and trace-based debugging
+- **CI/CD:** GitHub Actions and Docker — tests running automatically on every push
+- **Framework design:** structure, fixtures, test data, and failure analysis
+
+## Tools I work with
+Python · Java · Selenium · Appium · Postman · SQL · Git · JIRA · Jenkins
+
+## Background
+- Test automation lead experience, including mentoring and metrics
+- Regulated medical-device testing, where traceability and rigour matter
+- ISTQB-CTFL
+
+## What to look for
+Each project has a short README: what it tests, how to run it, and what design choices I made and why.
